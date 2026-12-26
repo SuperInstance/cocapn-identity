@@ -10,3 +10,7 @@ requires-python = ">=3.9"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/cocapn_identity"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
